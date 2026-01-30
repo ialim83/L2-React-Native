@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "180829879201",
+    "project_id": "rn-journal-app-813b0",
+    "storage_bucket": "rn-journal-app-813b0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180829879201:android:28bcf77b3fea366cc3e9e0",
+        "android_client_info": {
+          "package_name": "com.alimpersonal.rnjournalapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKBtn7O2R8jl8yjqEiwLanjwNEc6ji6fo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
